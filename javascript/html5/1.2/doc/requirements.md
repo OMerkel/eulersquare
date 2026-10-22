@@ -27,135 +27,242 @@ Requirement status labels used below:
 
 ### 3.1 Application-Level FR
 
-| ID | Requirement | Status |
-| --- | --- | --- |
-| FR-APP-001 | The application shall render an interactive Euler Square board in-browser without a backend dependency. | Tested |
-| FR-APP-002 | The application shall support puzzle sizes from `1x1` through `14x14`. | Tested |
-| FR-APP-003 | The application shall allow users to drag tiles and place them on board cells. | Partially Tested |
-| FR-APP-004 | The application shall snap a tile to a valid free cell when released within snap tolerance. | Tested |
-| FR-APP-005 | The application shall reject occupied target cells during snap attempts. | Tested |
-| FR-APP-006 | The application shall allow toggling a visual guide overlay. | Tested |
-| FR-APP-007 | The application shall validate solved state using row/column uniqueness of outer and inner colors. | Tested |
-| FR-APP-008 | The application shall provide a Solve action that animates tile placement for supported board sizes. | Tested |
-| FR-APP-009 | The application shall persist and restore game progress via browser local storage. | Tested |
-| FR-APP-010 | The application shall preserve tile state across viewport resize by snapshot/restore. | Tested |
+- **FR-APP-001**: The application shall render an interactive Euler Square board
+  in-browser without a backend dependency.
+  - Status: Tested
+- **FR-APP-002**: The application shall support puzzle sizes from `1x1` through
+  `14x14`.
+  - Status: Tested
+- **FR-APP-003**: The application shall allow users to drag tiles and place them
+  on board cells.
+  - Status: Partially Tested
+- **FR-APP-004**: The application shall snap a tile to a valid free cell when
+  released within snap tolerance.
+  - Status: Tested
+- **FR-APP-005**: The application shall reject occupied target cells during snap
+  attempts.
+  - Status: Tested
+- **FR-APP-006**: The application shall allow toggling a visual guide overlay.
+  - Status: Tested
+- **FR-APP-007**: The application shall validate solved state using row/column
+  uniqueness of outer and inner colors.
+  - Status: Tested
+- **FR-APP-008**: The application shall provide a Solve action that animates
+  tile placement for supported board sizes.
+  - Status: Tested
+- **FR-APP-009**: The application shall persist and restore game progress via
+  browser local storage.
+  - Status: Tested
+- **FR-APP-010**: The application shall preserve tile state across viewport
+  resize by snapshot/restore.
+  - Status: Tested
 
 ### 3.2 In-App Menu And Overlay FR
 
-| ID | Requirement | Status |
-| --- | --- | --- |
-| FR-MENU-001 | The application shall provide side navigation actions for New, Solve, Options, Rules, Info, and About. | Tested |
-| FR-MENU-002 | The application shall support opening and closing side navigation via menu button, close button, and backdrop click. | Tested |
-| FR-MENU-003 | The Options overlay shall allow selecting board size and applying changes through “Apply And Start New Game”. | Tested |
-| FR-MENU-004 | Overlay dialogs shall close via close button and by clicking overlay root outside panel. | Tested |
-| FR-MENU-005 | Status text shall reflect key transitions (preparing, progress, solved, invalid solved, no-solution guidance). | Partially Tested |
+- **FR-MENU-001**: The application shall provide side navigation actions for
+  New, Solve, Options, Rules, Info, and About.
+  - Status: Tested
+- **FR-MENU-002**: The application shall support opening and closing side
+  navigation via menu button, close button, and backdrop click.
+  - Status: Tested
+- **FR-MENU-003**: The Options overlay shall allow selecting board size and
+  applying changes through “Apply And Start New Game”.
+  - Status: Tested
+- **FR-MENU-004**: Overlay dialogs shall close via close button and by clicking
+  overlay root outside panel.
+  - Status: Tested
+- **FR-MENU-005**: Status text shall reflect key transitions (preparing,
+  progress, solved, invalid solved, no-solution guidance).
+  - Status: Partially Tested
 
 ### 3.3 Module-Specific FR
 
 #### 3.3.1 constants.js
 
-| ID | Requirement | Status |
-| --- | --- | --- |
-| FR-MOD-CON-001 | The constants module shall provide `GRID_MIN`, `GRID_MAX`, `GRID_DEFAULT`. | Tested |
-| FR-MOD-CON-002 | The constants module shall provide `NO_SOLUTION_SIZES` and guide templates for supported even sizes. | Tested |
-| FR-MOD-CON-003 | The constants module shall provide the base color palette used for tile generation. | Tested |
+- **FR-MOD-CON-001**: The constants module shall provide `GRID_MIN`, `GRID_MAX`,
+  `GRID_DEFAULT`.
+  - Status: Tested
+- **FR-MOD-CON-002**: The constants module shall provide `NO_SOLUTION_SIZES` and
+  guide templates for supported even sizes.
+  - Status: Tested
+- **FR-MOD-CON-003**: The constants module shall provide the base color palette
+  used for tile generation.
+  - Status: Tested
 
 #### 3.3.2 ui-constants.js
 
-| ID | Requirement | Status |
-| --- | --- | --- |
-| FR-MOD-UIC-001 | The UI constants module shall publish DOM element ID mapping used by the orchestrator. | Tested |
-| FR-MOD-UIC-002 | The UI constants module shall provide labels and status text tokens used by HMI flows. | Tested |
-| FR-MOD-UIC-003 | The UI constants module shall define pointer snap distance behavior constant. | Tested |
+- **FR-MOD-UIC-001**: The UI constants module shall publish DOM element ID
+  mapping used by the orchestrator.
+  - Status: Tested
+- **FR-MOD-UIC-002**: The UI constants module shall provide labels and status
+  text tokens used by HMI flows.
+  - Status: Tested
+- **FR-MOD-UIC-003**: The UI constants module shall define pointer snap distance
+  behavior constant.
+  - Status: Tested
 
 #### 3.3.3 solver.js
 
-| ID | Requirement | Status |
-| --- | --- | --- |
-| FR-MOD-SOL-001 | Solver shall expose API: `hasNoEulerSquareSolution`, `getGuideCombo`, `validateSolvedLayout`, `findSolveTargetForColors`. | Tested |
-| FR-MOD-SOL-002 | Solver shall detect no-solution square sizes based on configured set. | Tested |
-| FR-MOD-SOL-003 | Solver shall generate odd-order guide combinations using affine mapping. | Tested |
-| FR-MOD-SOL-004 | Solver shall validate solved layouts for row/column uniqueness and fullness. | Tested |
-| FR-MOD-SOL-005 | Solver shall identify matching free target coordinates for unplaced tile color pairs. | Tested |
+- **FR-MOD-SOL-001**: Solver shall expose API: `hasNoEulerSquareSolution`,
+  `getGuideCombo`, `validateSolvedLayout`, `findSolveTargetForColors`.
+  - Status: Tested
+- **FR-MOD-SOL-002**: Solver shall detect no-solution square sizes based on
+  configured set.
+  - Status: Tested
+- **FR-MOD-SOL-003**: Solver shall generate odd-order guide combinations using
+  affine mapping.
+  - Status: Tested
+- **FR-MOD-SOL-004**: Solver shall validate solved layouts for row/column
+  uniqueness and fullness.
+  - Status: Tested
+- **FR-MOD-SOL-005**: Solver shall identify matching free target coordinates for
+  unplaced tile color pairs.
+  - Status: Tested
 
 #### 3.3.4 game-state.js
 
-| ID | Requirement | Status |
-| --- | --- | --- |
-| FR-MOD-GST-001 | Game-state module shall expose API: `createPersistedState`, `parsePersistedState`, `createPieceSnapshot`, `restorePiecesFromSnapshot`. | Tested |
-| FR-MOD-GST-002 | Persisted state shall include grid dimensions, tile combos, and piece placement state. | Tested |
-| FR-MOD-GST-003 | For unplaced pieces, persisted/snapshot state shall store relative coordinates. | Tested |
-| FR-MOD-GST-004 | Restore shall reconstruct piece coordinates and board occupancy map. | Tested |
-| FR-MOD-GST-005 | Parse shall reject missing/invalid persisted payloads. | Tested |
+- **FR-MOD-GST-001**: Game-state module shall expose API:
+  `createPersistedState`, `parsePersistedState`, `createPieceSnapshot`,
+  `restorePiecesFromSnapshot`.
+  - Status: Tested
+- **FR-MOD-GST-002**: Persisted state shall include grid dimensions, tile
+  combos, and piece placement state.
+  - Status: Tested
+- **FR-MOD-GST-003**: For unplaced pieces, persisted/snapshot state shall store
+  relative coordinates.
+  - Status: Tested
+- **FR-MOD-GST-004**: Restore shall reconstruct piece coordinates and board
+  occupancy map.
+  - Status: Tested
+- **FR-MOD-GST-005**: Parse shall reject missing/invalid persisted payloads.
+  - Status: Tested
 
 #### 3.3.5 board-renderer.js
 
-| ID | Requirement | Status |
-| --- | --- | --- |
-| FR-MOD-BRD-001 | Board renderer shall expose API: `createPieceCanvas`, `buildBoardLayout`. | Tested |
-| FR-MOD-BRD-002 | Piece canvas rendering shall include outer/inner color regions and tile framing. | Tested |
-| FR-MOD-BRD-003 | Board layout shall compute tile dimensions from playfield size and grid dimensions. | Tested |
-| FR-MOD-BRD-004 | Board overlay shall render guide texture and apply configured opacity. | Tested |
-| FR-MOD-BRD-005 | Returned layout shall include board geometry aliases (`w/h` and `width/height`). | Tested |
+- **FR-MOD-BRD-001**: Board renderer shall expose API: `createPieceCanvas`,
+  `buildBoardLayout`.
+  - Status: Tested
+- **FR-MOD-BRD-002**: Piece canvas rendering shall include outer/inner color
+  regions and tile framing.
+  - Status: Tested
+- **FR-MOD-BRD-003**: Board layout shall compute tile dimensions from playfield
+  size and grid dimensions.
+  - Status: Tested
+- **FR-MOD-BRD-004**: Board overlay shall render guide texture and apply
+  configured opacity.
+  - Status: Tested
+- **FR-MOD-BRD-005**: Returned layout shall include board geometry aliases
+  (`w/h` and `width/height`).
+  - Status: Tested
 
 #### 3.3.6 input-controller.js
 
-| ID | Requirement | Status |
-| --- | --- | --- |
-| FR-MOD-INP-001 | Input controller shall expose a `create` factory and pointer binding methods. | Tested |
-| FR-MOD-INP-002 | Pointer-down shall capture active piece and drag offsets. | Tested |
-| FR-MOD-INP-003 | Pointer-move shall clamp tile movement within playfield bounds. | Tested |
-| FR-MOD-INP-004 | Pointer-up shall compute snap candidate based on geometry and tolerance. | Tested |
-| FR-MOD-INP-005 | On valid snap, controller shall dispatch callback with resolved snap cell. | Tested |
-| FR-MOD-INP-006 | On solved-piece pickup, controller shall trigger lift callback before drag. | Tested |
+- **FR-MOD-INP-001**: Input controller shall expose a `create` factory and
+  pointer binding methods.
+  - Status: Tested
+- **FR-MOD-INP-002**: Pointer-down shall capture active piece and drag offsets.
+  - Status: Tested
+- **FR-MOD-INP-003**: Pointer-move shall clamp tile movement within playfield
+  bounds.
+  - Status: Tested
+- **FR-MOD-INP-004**: Pointer-up shall compute snap candidate based on geometry
+  and tolerance.
+  - Status: Tested
+- **FR-MOD-INP-005**: On valid snap, controller shall dispatch callback with
+  resolved snap cell.
+  - Status: Tested
+- **FR-MOD-INP-006**: On solved-piece pickup, controller shall trigger lift
+  callback before drag.
+  - Status: Tested
 
 #### 3.3.7 hmi.js (orchestration)
 
-| ID | Requirement | Status |
-| --- | --- | --- |
-| FR-MOD-HMI-001 | HMI shall verify all required modules are loaded before bootstrap. | Tested |
-| FR-MOD-HMI-002 | HMI shall orchestrate startup by populating options and restoring or starting a new game. | Tested |
-| FR-MOD-HMI-003 | HMI shall bind menu, overlay, and gameplay events. | Tested |
-| FR-MOD-HMI-004 | HMI shall synchronize solved count, occupancy, and status text on snap/unsnap actions. | Partially Tested |
-| FR-MOD-HMI-005 | HMI shall delegate rendering/state/input/solver responsibilities to specialized modules. | Tested |
+- **FR-MOD-HMI-001**: HMI shall verify all required modules are loaded before
+  bootstrap.
+  - Status: Tested
+- **FR-MOD-HMI-002**: HMI shall orchestrate startup by populating options and
+  restoring or starting a new game.
+  - Status: Tested
+- **FR-MOD-HMI-003**: HMI shall bind menu, overlay, and gameplay events.
+  - Status: Tested
+- **FR-MOD-HMI-004**: HMI shall synchronize solved count, occupancy, and status
+  text on snap/unsnap actions.
+  - Status: Partially Tested
+- **FR-MOD-HMI-005**: HMI shall delegate rendering/state/input/solver
+  responsibilities to specialized modules.
+  - Status: Tested
 
 #### 3.3.8 sw.js (PWA/offline)
 
-| ID | Requirement | Status |
-| --- | --- | --- |
-| FR-MOD-SW-001 | Service worker shall precache core runtime assets at install. | Tested |
-| FR-MOD-SW-002 | Service worker shall cache dev test assets only in local debug host contexts. | Tested |
-| FR-MOD-SW-003 | Service worker shall use cache-first strategy for static assets. | Tested |
-| FR-MOD-SW-004 | Service worker shall use network-first strategy for non-static app requests. | Tested |
-| FR-MOD-SW-005 | Service worker shall provide `index.html` offline fallback for document requests. | Tested |
+- **FR-MOD-SW-001**: Service worker shall precache core runtime assets at
+  install.
+  - Status: Tested
+- **FR-MOD-SW-002**: Service worker shall cache dev test assets only in local
+  debug host contexts.
+  - Status: Tested
+- **FR-MOD-SW-003**: Service worker shall use cache-first strategy for static
+  assets.
+  - Status: Tested
+- **FR-MOD-SW-004**: Service worker shall use network-first strategy for
+  non-static app requests.
+  - Status: Tested
+- **FR-MOD-SW-005**: Service worker shall provide `index.html` offline fallback
+  for document requests.
+  - Status: Tested
 
 ## 4. Non-Functional Requirements (NFR)
 
 ### 4.1 Global NFR
 
-| ID | Requirement | Rationale | Status |
-| --- | --- | --- | --- |
-| NFR-GLOB-001 | Maintainability: architecture shall remain modular with clear responsibilities per JS file. | Easier change isolation and review | Tested |
-| NFR-GLOB-002 | Testability: logic-heavy components shall be testable independently of full UI runtime. | Faster, targeted regression detection | Tested |
-| NFR-GLOB-003 | Responsiveness: UI shall remain usable on resize and mobile pointer inputs. | Device compatibility | Partially Tested |
-| NFR-GLOB-004 | Reliability: persisted game state shall recover safely or fail gracefully on malformed data. | Prevent corrupt startup flows | Tested |
-| NFR-GLOB-005 | Offline readiness: core app shall run without network after SW install. | PWA behavior | Implemented |
-| NFR-GLOB-006 | Compatibility: runtime shall use broadly available browser APIs (Canvas, Pointer Events, localStorage, SW). | Mainstream browser support | Tested |
+- **NFR-GLOB-001**: Maintainability: architecture shall remain modular with
+  clear responsibilities per JS file.
+  - Rationale: Easier change isolation and review
+  - Status: Tested
+- **NFR-GLOB-002**: Testability: logic-heavy components shall be testable
+  independently of full UI runtime.
+  - Rationale: Faster, targeted regression detection
+  - Status: Tested
+- **NFR-GLOB-003**: Responsiveness: UI shall remain usable on resize and mobile
+  pointer inputs.
+  - Rationale: Device compatibility
+  - Status: Partially Tested
+- **NFR-GLOB-004**: Reliability: persisted game state shall recover safely or
+  fail gracefully on malformed data.
+  - Rationale: Prevent corrupt startup flows
+  - Status: Tested
+- **NFR-GLOB-005**: Offline readiness: core app shall run without network after
+  SW install.
+  - Rationale: PWA behavior
+  - Status: Implemented
+- **NFR-GLOB-006**: Compatibility: runtime shall use broadly available browser
+  APIs (Canvas, Pointer Events, localStorage, SW).
+  - Rationale: Mainstream browser support
+  - Status: Tested
 
 ### 4.2 Module-Level NFR
 
-| ID | Requirement | Status |
-| --- | --- | --- |
-| NFR-MOD-SOL-001 | Solver functions should be deterministic for same inputs and side-effect free. | Tested |
-| NFR-MOD-GST-001 | Game-state operations should be serialization-safe JSON payloads. | Tested |
-| NFR-MOD-BRD-001 | Board renderer should perform bounded-size canvas drawing per board cell. | Partially Tested |
-| NFR-MOD-INP-001 | Input controller should isolate pointer state to internal controller instance. | Tested |
-| NFR-MOD-HMI-001 | HMI should avoid owning low-level logic now delegated to modules. | Tested |
-| NFR-MOD-SW-001 | SW cache versions should be explicit and upgradeable via version bump. | Tested |
+- **NFR-MOD-SOL-001**: Solver functions should be deterministic for same inputs
+  and side-effect free.
+  - Status: Tested
+- **NFR-MOD-GST-001**: Game-state operations should be serialization-safe JSON
+  payloads.
+  - Status: Tested
+- **NFR-MOD-BRD-001**: Board renderer should perform bounded-size canvas drawing
+  per board cell.
+  - Status: Partially Tested
+- **NFR-MOD-INP-001**: Input controller should isolate pointer state to internal
+  controller instance.
+  - Status: Tested
+- **NFR-MOD-HMI-001**: HMI should avoid owning low-level logic now delegated to
+  modules.
+  - Status: Tested
+- **NFR-MOD-SW-001**: SW cache versions should be explicit and upgradeable via
+  version bump.
+  - Status: Tested
 
 ## 5. Requirement Traceability To Unit Tests
 
-Coverage unit in this matrix is the current test case function (suite-level test
+Coverage unit in this list is the current test case function (suite-level test
 method). For assertion-level granularity, each test can be split further.
 
 Legend:
@@ -163,43 +270,112 @@ Legend:
 - `Direct`: test directly verifies requirement behavior
 - `Indirect`: test provides supporting evidence
 
-### 5.1 Traceability Matrix (All Current Unit Tests)
+### 5.1 Traceability List (All Current Unit Tests)
 
-| Test File | Suite.Test | Requirement IDs Covered | Coverage Type |
-| --- | --- | --- | --- |
-| constants.tests.js | constants.exposesExpectedApi | FR-MOD-CON-001, FR-MOD-CON-002 | Direct |
-| constants.tests.js | constants.providesBasePaletteContract | FR-MOD-CON-003 | Direct |
-| ui-constants.tests.js | ui-constants.exposesExpectedApi | FR-MOD-UIC-001 | Direct |
-| ui-constants.tests.js | ui-constants.providesUiLabelsAndStatusTokens | FR-MOD-UIC-002, FR-MOD-UIC-003 | Direct |
-| solver.tests.js | solver.exposesExpectedApi | FR-MOD-SOL-001 | Direct |
-| solver.tests.js | solver.detectsNoSolutionSizes | FR-MOD-SOL-002, FR-APP-002 | Direct |
-| solver.tests.js | solver.buildsGuideComboForOddOrders | FR-MOD-SOL-003, FR-APP-007 | Direct |
-| solver.tests.js | solver.validatesSolvedLayoutRules | FR-MOD-SOL-004, FR-APP-007 | Direct |
-| solver.tests.js | solver.findsSolveTargetForColors | FR-MOD-SOL-005 | Direct |
-| game-state.tests.js | game-state.exposesExpectedApi | FR-MOD-GST-001 | Direct |
-| game-state.tests.js | game-state.createsAndParsesPersistedState | FR-MOD-GST-002, FR-MOD-GST-003, FR-APP-009, NFR-GLOB-004 | Direct |
-| game-state.tests.js | game-state.restoresSnapshotAndOccupancy | FR-MOD-GST-004, FR-APP-010 | Direct |
-| game-state.tests.js | game-state.rejectsMalformedPersistedPayloads | FR-MOD-GST-005, NFR-GLOB-004 | Direct |
-| board-renderer.tests.js | board-renderer.exposesExpectedApi | FR-MOD-BRD-001 | Direct |
-| board-renderer.tests.js | board-renderer.createsTileCanvas | FR-MOD-BRD-002, NFR-GLOB-006 | Direct |
-| board-renderer.tests.js | board-renderer.computesBoardLayoutAndAppliesStyles | FR-MOD-BRD-003, FR-MOD-BRD-004, FR-MOD-BRD-005, FR-APP-001 | Direct |
-| input-controller.tests.js | input-controller.exposesExpectedApi | FR-MOD-INP-001 | Direct |
-| input-controller.tests.js | input-controller.handlesLiftMoveAndSnapLifecycle | FR-MOD-INP-002, FR-MOD-INP-003, FR-MOD-INP-004, FR-MOD-INP-005, FR-MOD-INP-006, FR-APP-003, FR-APP-004 | Direct |
-| input-controller.tests.js | input-controller.rejectsSnapToOccupiedCell | FR-APP-005, FR-MOD-INP-004, FR-MOD-INP-005 | Direct |
-| hmi.tests.js | hmi-integration.requiredDomElementsExist | FR-MOD-HMI-001, FR-MOD-UIC-001, FR-APP-001 | Direct |
-| hmi.tests.js | hmi-integration.sizeSelectorRangeAndDefault | FR-APP-002, FR-MENU-003, FR-MOD-CON-001 | Direct |
-| hmi.tests.js | hmi-integration.paletteLegendRendered | FR-MOD-HMI-002, FR-MENU-005 | Indirect |
-| hmi.tests.js | hmi-integration.cssAndBrowserSupportChecks | FR-APP-001, NFR-GLOB-003, NFR-GLOB-006 | Direct |
-| hmi.tests.js | hmi-integration.togglesGuideOpacityAndButtonLabel | FR-APP-006, FR-MOD-HMI-004 | Direct |
-| hmi.tests.js | hmi-integration.menuOpenAndClosePaths | FR-MENU-002, FR-MOD-HMI-003 | Direct |
-| hmi.tests.js | hmi-integration.overlayOpenAndClosePaths | FR-MENU-004, FR-MOD-HMI-003 | Direct |
-| hmi.tests.js | hmi-integration.solveUnsupportedAndSupportedSizes | FR-APP-008 | Direct |
-| sw.tests.node.js | sw-node.registersLifecycleEventHandlers | FR-MOD-SW-001 | Direct |
-| sw.tests.node.js | sw-node.precacheCoreAssetsInProductionHost | FR-MOD-SW-001, NFR-MOD-SW-001 | Direct |
-| sw.tests.node.js | sw-node.precacheDevTestAssetsOnLocalhost | FR-MOD-SW-002 | Direct |
-| sw.tests.node.js | sw-node.servesStaticFromCacheFirst | FR-MOD-SW-003 | Direct |
-| sw.tests.node.js | sw-node.fallbackBehaviorForStaticAndDocuments | FR-MOD-SW-005 | Direct |
-| sw.tests.node.js | sw-node.networkFirstForNonStaticAndRuntimeCaching | FR-MOD-SW-004 | Direct |
+- **constants.exposesExpectedApi** (`constants.tests.js`)
+  - Requirement IDs covered: FR-MOD-CON-001, FR-MOD-CON-002
+  - Coverage type: Direct
+- **constants.providesBasePaletteContract** (`constants.tests.js`)
+  - Requirement IDs covered: FR-MOD-CON-003
+  - Coverage type: Direct
+- **ui-constants.exposesExpectedApi** (`ui-constants.tests.js`)
+  - Requirement IDs covered: FR-MOD-UIC-001
+  - Coverage type: Direct
+- **ui-constants.providesUiLabelsAndStatusTokens** (`ui-constants.tests.js`)
+  - Requirement IDs covered: FR-MOD-UIC-002, FR-MOD-UIC-003
+  - Coverage type: Direct
+- **solver.exposesExpectedApi** (`solver.tests.js`)
+  - Requirement IDs covered: FR-MOD-SOL-001
+  - Coverage type: Direct
+- **solver.detectsNoSolutionSizes** (`solver.tests.js`)
+  - Requirement IDs covered: FR-MOD-SOL-002, FR-APP-002
+  - Coverage type: Direct
+- **solver.buildsGuideComboForOddOrders** (`solver.tests.js`)
+  - Requirement IDs covered: FR-MOD-SOL-003, FR-APP-007
+  - Coverage type: Direct
+- **solver.validatesSolvedLayoutRules** (`solver.tests.js`)
+  - Requirement IDs covered: FR-MOD-SOL-004, FR-APP-007
+  - Coverage type: Direct
+- **solver.findsSolveTargetForColors** (`solver.tests.js`)
+  - Requirement IDs covered: FR-MOD-SOL-005
+  - Coverage type: Direct
+- **game-state.exposesExpectedApi** (`game-state.tests.js`)
+  - Requirement IDs covered: FR-MOD-GST-001
+  - Coverage type: Direct
+- **game-state.createsAndParsesPersistedState** (`game-state.tests.js`)
+  - Requirement IDs covered: FR-MOD-GST-002, FR-MOD-GST-003, FR-APP-009,
+    NFR-GLOB-004
+  - Coverage type: Direct
+- **game-state.restoresSnapshotAndOccupancy** (`game-state.tests.js`)
+  - Requirement IDs covered: FR-MOD-GST-004, FR-APP-010
+  - Coverage type: Direct
+- **game-state.rejectsMalformedPersistedPayloads** (`game-state.tests.js`)
+  - Requirement IDs covered: FR-MOD-GST-005, NFR-GLOB-004
+  - Coverage type: Direct
+- **board-renderer.exposesExpectedApi** (`board-renderer.tests.js`)
+  - Requirement IDs covered: FR-MOD-BRD-001
+  - Coverage type: Direct
+- **board-renderer.createsTileCanvas** (`board-renderer.tests.js`)
+  - Requirement IDs covered: FR-MOD-BRD-002, NFR-GLOB-006
+  - Coverage type: Direct
+- **board-renderer.computesBoardLayoutAndAppliesStyles**
+  (`board-renderer.tests.js`)
+  - Requirement IDs covered: FR-MOD-BRD-003, FR-MOD-BRD-004, FR-MOD-BRD-005,
+    FR-APP-001
+  - Coverage type: Direct
+- **input-controller.exposesExpectedApi** (`input-controller.tests.js`)
+  - Requirement IDs covered: FR-MOD-INP-001
+  - Coverage type: Direct
+- **input-controller.handlesLiftMoveAndSnapLifecycle**
+  (`input-controller.tests.js`)
+  - Requirement IDs covered: FR-MOD-INP-002, FR-MOD-INP-003, FR-MOD-INP-004,
+    FR-MOD-INP-005, FR-MOD-INP-006, FR-APP-003, FR-APP-004
+  - Coverage type: Direct
+- **input-controller.rejectsSnapToOccupiedCell** (`input-controller.tests.js`)
+  - Requirement IDs covered: FR-APP-005, FR-MOD-INP-004, FR-MOD-INP-005
+  - Coverage type: Direct
+- **hmi-integration.requiredDomElementsExist** (`hmi.tests.js`)
+  - Requirement IDs covered: FR-MOD-HMI-001, FR-MOD-UIC-001, FR-APP-001
+  - Coverage type: Direct
+- **hmi-integration.sizeSelectorRangeAndDefault** (`hmi.tests.js`)
+  - Requirement IDs covered: FR-APP-002, FR-MENU-003, FR-MOD-CON-001
+  - Coverage type: Direct
+- **hmi-integration.paletteLegendRendered** (`hmi.tests.js`)
+  - Requirement IDs covered: FR-MOD-HMI-002, FR-MENU-005
+  - Coverage type: Indirect
+- **hmi-integration.cssAndBrowserSupportChecks** (`hmi.tests.js`)
+  - Requirement IDs covered: FR-APP-001, NFR-GLOB-003, NFR-GLOB-006
+  - Coverage type: Direct
+- **hmi-integration.togglesGuideOpacityAndButtonLabel** (`hmi.tests.js`)
+  - Requirement IDs covered: FR-APP-006, FR-MOD-HMI-004
+  - Coverage type: Direct
+- **hmi-integration.menuOpenAndClosePaths** (`hmi.tests.js`)
+  - Requirement IDs covered: FR-MENU-002, FR-MOD-HMI-003
+  - Coverage type: Direct
+- **hmi-integration.overlayOpenAndClosePaths** (`hmi.tests.js`)
+  - Requirement IDs covered: FR-MENU-004, FR-MOD-HMI-003
+  - Coverage type: Direct
+- **hmi-integration.solveUnsupportedAndSupportedSizes** (`hmi.tests.js`)
+  - Requirement IDs covered: FR-APP-008
+  - Coverage type: Direct
+- **sw-node.registersLifecycleEventHandlers** (`sw.tests.node.js`)
+  - Requirement IDs covered: FR-MOD-SW-001
+  - Coverage type: Direct
+- **sw-node.precacheCoreAssetsInProductionHost** (`sw.tests.node.js`)
+  - Requirement IDs covered: FR-MOD-SW-001, NFR-MOD-SW-001
+  - Coverage type: Direct
+- **sw-node.precacheDevTestAssetsOnLocalhost** (`sw.tests.node.js`)
+  - Requirement IDs covered: FR-MOD-SW-002
+  - Coverage type: Direct
+- **sw-node.servesStaticFromCacheFirst** (`sw.tests.node.js`)
+  - Requirement IDs covered: FR-MOD-SW-003
+  - Coverage type: Direct
+- **sw-node.fallbackBehaviorForStaticAndDocuments** (`sw.tests.node.js`)
+  - Requirement IDs covered: FR-MOD-SW-005
+  - Coverage type: Direct
+- **sw-node.networkFirstForNonStaticAndRuntimeCaching** (`sw.tests.node.js`)
+  - Requirement IDs covered: FR-MOD-SW-004
+  - Coverage type: Direct
 
 ## 6. Coverage Measurement On Demand
 
@@ -208,7 +384,10 @@ Legend:
 Compute requirement coverage at run time as:
 
 - Requirement coverage ratio:
-  - $Coverage = \frac{\#Requirements\ with\ at\ least\ one\ passing\ mapped\ test}{\#Total\ Requirements\ in\ scope}$
+  - $$
+    Coverage = \frac{\#Requirements\ with\ at\ least\ one\ passing\ mapped\ test}
+    {\#Total\ Requirements\ in\ scope}
+    $$
 - Test pass ratio:
   - $PassRate = \frac{\#Passing\ tests}{\#Executed\ tests}$
 
@@ -217,7 +396,7 @@ For auditable coverage snapshots:
 1. Enable tests (`localhost` or `?tests=1`).
 2. Run all suites (`window.EulerSquareTestHarness.runAll()`).
 3. Capture console output.
-4. Resolve each test result against table in section 5.1.
+4. Resolve each test result against the list in section 5.1.
 5. Mark each linked requirement as:
    - `Pass`: all mapped tests passed
    - `Fail`: at least one mapped test failed
@@ -259,7 +438,9 @@ Automated option (recommended):
 1. Equivalent manual merge command:
 
   ```powershell
-  Get-Content javascript/html5/1.2/src/test/harness-output.txt, javascript/html5/1.2/src/test/sw-harness-output.txt | Set-Content javascript/html5/1.2/src/test/coverage-input.txt
+  Get-Content javascript/html5/1.2/src/test/harness-output.txt, `
+    javascript/html5/1.2/src/test/sw-harness-output.txt |
+    Set-Content javascript/html5/1.2/src/test/coverage-input.txt
   ```
 
 1. Run the coverage reporter:
@@ -313,9 +494,12 @@ Automated option (recommended):
 1. Optional filters and formats:
 
   ```powershell
-  node javascript/html5/1.2/src/test/requirements-coverage.js --input javascript/html5/1.2/src/test/harness-output.txt --scope FR
-  node javascript/html5/1.2/src/test/requirements-coverage.js --input javascript/html5/1.2/src/test/harness-output.txt --scope NFR
-  node javascript/html5/1.2/src/test/requirements-coverage.js --input javascript/html5/1.2/src/test/harness-output.txt --format json
+  node javascript/html5/1.2/src/test/requirements-coverage.js `
+    --input javascript/html5/1.2/src/test/harness-output.txt --scope FR
+  node javascript/html5/1.2/src/test/requirements-coverage.js `
+    --input javascript/html5/1.2/src/test/harness-output.txt --scope NFR
+  node javascript/html5/1.2/src/test/requirements-coverage.js `
+    --input javascript/html5/1.2/src/test/harness-output.txt --format json
   ```
 
 The reporter outputs:
@@ -345,15 +529,21 @@ Utility regression self-test:
 
 The previously listed FR coverage gaps were closed in this iteration.
 
-Current residual gaps are primarily around non-functional and higher-level integration concerns:
+Current residual gaps are primarily around non-functional and higher-level
+integration concerns:
 
-- NFR-GLOB-003 (broader responsiveness coverage across resize and pointer-device matrix)
-- NFR-GLOB-005 (end-to-end offline behavior with browser-level SW activation flow)
-- NFR-MOD-BRD-001 (renderer performance/bounds characteristics beyond functional assertions)
+- NFR-GLOB-003 (broader responsiveness coverage across resize and
+  pointer-device matrix)
+- NFR-GLOB-005 (end-to-end offline behavior with browser-level SW activation
+  flow)
+- NFR-MOD-BRD-001 (renderer performance/bounds characteristics beyond
+  functional assertions)
 
 ### 6.3 Suggested Coverage Enhancements
 
-1. Add browser automation coverage for full offline lifecycle (install, activate, reload, offline navigation).
+1. Add browser automation coverage for full offline lifecycle (install, activate,
+   reload, offline navigation).
 2. Add resize and pointer-device matrix tests to improve NFR-GLOB-003 confidence.
 3. Add lightweight performance-budget checks for board rendering at high grid sizes.
-4. Extend reporter ingestion for structured browser exports (JSON snapshots) to avoid log parsing ambiguity.
+4. Extend reporter ingestion for structured browser exports (JSON snapshots) to
+   avoid log parsing ambiguity.
