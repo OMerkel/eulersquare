@@ -1,11 +1,10 @@
-# ![Euler Square icon](javascript/html5/1.2/src/img/icons/euler-64.png) Euler Square
+# ![Euler Square icon](javascript/html5/src/img/icons/euler-64.png) Euler Square
 
-## Leonhard Euler's Magic Square
+## Leonhard Euler's Graeco-Latin Square
 
-* *Start an* **Euler Square** *solitaire game and solve the puzzle on your own at*
-  * [http://omerkel.github.io/eulersquare/javascript/html5/1.2/src](http://omerkel.github.io/eulersquare/javascript/html5/1.2/src)
-  * [http://omerkel.github.io/eulersquare/javascript/html5/1.1/src](http://omerkel.github.io/eulersquare/javascript/html5/1.1/src)
-  * [German-language version](http://omerkel.github.io/eulersquare/javascript/html5/1.1/src/index_de.html)
+* *Start an* **Euler Square** *solitaire game and solve the puzzle on your own
+  at*
+  * [http://omerkel.github.io/eulersquare/javascript/html5/src](http://omerkel.github.io/eulersquare/javascript/html5/src)
 
 **Keywords:** *Leonhard Euler, Euler Square, Euler'sches Quadrat,
 Magic Square, Graeco-Latin square, Griechisch-Lateinisches Quadrat,
@@ -14,23 +13,17 @@ Catherine the Great, Katharina die Gro&szlig;e, 36 officers problem,
 thirty-six officers problem, Albrecht D&uuml;rer, Melencolia &sect; I*
 
 To get more detailed background information visit the
-info page while Euler Square puzzle is running.
+info subpage while Euler Square puzzle is running.
 
-### Screenshots
+### Puzzle sizes and validation
 
-#### Application as installed in FirefoxOS (B2G)
+The puzzle offers sizes 1x1 through 14x14. Orders 2 and 6 have no Graeco-Latin
+solution; the guide shows question marks and Solve functionality is unavailable
+for those sizes. Every other offered size, including 1 and 14, has a solution.
 
-![Application as installed in FirefoxOS (B2G), own work, Oliver Merkel, Creative Commons Attribution-Share Alike license](doc/img/eulerb2g.png)
-
-Own work, Oliver Merkel. Licensed under
-[Creative Commons Attribution-ShareAlike 3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0).
-
-#### Euler Square application showing gameplay in MS IE10 on Win8 desktop
-
-![Euler Square application showing gameplay in MS IE10 on Win8 desktop instead of smaller resolution device, own work, Oliver Merkel, Creative Commons License](doc/img/euler_ie10gameplay.png)
-
-Own work, Oliver Merkel. Licensed under
-[Creative Commons Attribution-ShareAlike 3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0).
+A solved board has every cell filled, each color appearing once per row and
+column in each layer, and every outer/inner color pair appearing once.
+The game generates one tile for each possible color pair.
 
 ## Beware: Spoiler
 
@@ -39,26 +32,32 @@ do not look too closely onto the next screenshots.
 
 ### Gameplay Screenshots
 
-#### Initial version in Firefox OS Simulator (10x10)
+Some solutions (like in 10x10 and 14x14) of the Graeco-Latin Squares have valid smaller Graeco-Latin Squares included. E.g. watch out for the 3x3 sub-squares.
 
-![Screenshot of an initial version of Euler Square in Firefox OS Simulator. This 10x10 Graeco-Latin Square has a valid 3x3 Graeco-Latin Square included, own work, Oliver Merkel, Creative Commons Attribution-Share Alike license](doc/img/euler10b2g.png)
+A valid 14x14 Graeco-Latin square
 
-Initial version in Firefox OS Simulator. This 10x10 Graeco-Latin Square has a
-valid 3x3 Graeco-Latin Square included. Own work, Oliver Merkel. Licensed under
-[Creative Commons Attribution-ShareAlike 3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0).
+[![Valid 14x14 Graeco-Latin square](doc/img/thumb_graeco_latin_square_14x14.png)](doc/img/graeco_latin_square_14x14.png)
 
-#### Euler Square on Geeksphone Peak (7x7)
+Old version in Firefox OS Simulator (10x10)
 
-![Euler Square of order seven on a Geeksphone Peak mobile device, own work, Oliver Merkel, Creative Commons Attribution-Share Alike license](doc/img/euler_square_7_geeksphone_peak.jpg)
+[![Early 10x10 Graeco-Latin square in Firefox OS](doc/img/thumb_euler10b2g.png)](doc/img/euler10b2g.png)
 
-Euler Square of order seven on a Geeksphone Peak mobile device. Own work,
-Oliver Merkel. Licensed under
-[Creative Commons Attribution-ShareAlike 3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0).
+Old version of an Euler Square on Geeksphone Peak device (7x7)
 
-#### Another 10x10 solution
+[![Geeksphone Peak 7x7](doc/img/thumb_euler_square_7_geeksphone_peak.jpg)](doc/img/euler_square_7_geeksphone_peak.jpg)
 
-![Another 10x10 solution with tiles of same inner and outer color on long diagonal only, own work, Oliver Merkel, Creative Commons Attribution-Share Alike license](doc/img/euler_another10x10.png)
+[![Euler Square running on Firefox OS (B2G)](doc/img/thumb_eulerb2g.png)](doc/img/eulerb2g.png)
+
+[![IE10 gameplay](doc/img/thumb_euler_ie10gameplay.png)](doc/img/euler_ie10gameplay.png)
 
 Another solution sized 10x10. This solution has tiles of same inner and outer
-color on long diagonal only. Own work, Oliver Merkel. Licensed under
+color on long diagonal only.
+
+[![Another 10x10 solution](doc/img/thumb_euler_another10x10.png)](doc/img/euler_another10x10.png)
+
+Screenshot images are own work and licensed under
 [Creative Commons Attribution-ShareAlike 3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0).
+
+The Euler Square application itself is MIT licensed.
+
+Other assets and sub-assets might use other licenses if explicitely mentioned.
